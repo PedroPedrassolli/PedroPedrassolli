@@ -1,4 +1,4 @@
-<a href="https://pedrassolli.vercel.app">
+<a href="https://pedrassolli.cloud.run">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/banner-light.svg">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pedrassolli.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://pedrassolli.cloud.run"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/pedro-pedrassolli-97b636162">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:pedrassolli.software@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/pedro-emottasistemas">Work GitHub</a>
@@ -19,11 +19,11 @@
 
 ## Projects
 
-<a href="https://pedrassolli.vercel.app">
+<a href="https://pedrassolli.cloud.run">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/portfolio-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/portfolio-light.svg">
-    <img alt="Portfolio: Rails 8 API and React 19 on Vercel, bilingual, with content in YAML, Minitest at 100% coverage, Playwright and Lighthouse 100 for accessibility and SEO." src="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/portfolio-dark.svg" width="100%">
+    <img alt="Portfolio: Rails 8 API and React 19 on Google Cloud Run, bilingual, with content in YAML, Minitest at 100% coverage, Playwright and Lighthouse 100 for accessibility and SEO." src="https://raw.githubusercontent.com/PedroPedrassolli/PedroPedrassolli/main/assets/portfolio-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <sub>Try them live: <a href="https://br-validators.vercel.app">br_validators test page</a> · <a href="https://rubygems.org/gems/br_validators">br_validators on RubyGems</a> · <a href="https://simples-nacional-br.vercel.app">Simples Nacional calculator</a></sub>
+  <sub>Try them live: <a href="https://br-validators.cloud.run">br_validators test page</a> · <a href="https://rubygems.org/gems/br_validators">br_validators on RubyGems</a> · <a href="https://simples-nacional.cloud.run">Simples Nacional calculator</a></sub>
 </p>
 
 ## Things I like working with
